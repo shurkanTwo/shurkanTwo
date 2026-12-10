@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Lucas Lepski&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 8, Total Commits  (last year) : 6884, Total PRs: 2324, Total Issues: 48, Contributed to (last year): 95</desc>
+        <desc id="descId">Total Stars Earned: 8, Total Commits  (last year) : 6884, Total PRs: 2325, Total Issues: 48, Contributed to (last year): 95</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
